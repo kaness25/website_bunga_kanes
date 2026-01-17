@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontak - giftbycaifaa_22</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>giftbycaifaa_22</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="kontak">
+    <h2>Kontak Kami</h2>
+    <form id="formKontak">
+      <input type="text" name="nama" placeholder="Nama Anda" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <textarea name="pesan" placeholder="Pesan Anda" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+    <p id="statusPesan"></p>
+  </section>
+
+  <footer>
+    &copy; giftbycaifaa_22
+  </footer>
+
+  <script>
+    const form = document.getElementById("formKontak");
+    const status = document.getElementById("statusPesan");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      status.textContent = "Pesan berhasil dikirim!";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
